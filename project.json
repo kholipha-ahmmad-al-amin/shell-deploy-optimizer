@@ -1,0 +1,17 @@
+{
+  "number": 288,
+  "name": "shell-deploy-optimizer",
+  "title": "Shell Deploy Optimizer",
+  "niche": "safe local deployment preflight",
+  "target_user": "DevOps learners",
+  "primary_skill": "Shell scripting",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "batch",
+  "kind": "batch",
+  "workflow": "choose a better allocation or sequence under constraints for safe local deployment preflight.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain shell-deploy addresses safe local deployment preflight; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 29,
+  "workflow_index": 8
+}
